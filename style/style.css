@@ -1,0 +1,1142 @@
+@import url('https://fonts.googleapis.com/css2?family=Spartan:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+
+
+/*--------------------------------------------------------------------*/
+/*La partie par défault et remise à 0*/
+/*--------------------------------------------------------------------*/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Spartan', sans-serif;
+}
+
+h1{
+    font-size: 50px;
+    line-height: 64px;
+    color: white;
+}
+
+h2{
+    font-size: 46px;
+    line-height: 54px;
+    color: white;
+}
+
+h4{
+    font-size: 20px;
+    color: white;
+}
+
+h6{
+    font-weight: 700;
+    font-size: 12px;
+}
+
+p {
+    font-size: 16px;
+    margin: 15px 0 20px 0;
+}
+
+.section-p1{
+    padding: 40px 80px;
+}
+.section-m1{
+    margin: 40px 0; 
+}
+body{
+    width: 100%;
+    background: url('../img/bg1.jpg') no-repeat center center/cover;
+}
+
+
+
+
+/*--------------------------------------------------------------------*/
+/*La parite header qui contient essentiellement la barre de navigation*/
+/*--------------------------------------------------------------------*/
+
+#header{
+    min-width: 99%;
+    max-width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 50px;
+    background-color:rgba(0, 0, 0, 0.80);
+    z-index: 999;
+    position: sticky;
+    top: 0;
+    left: 0;
+}
+
+#gauche{
+    min-width: 19%;
+    max-width: 20%;
+}
+#gauche img{
+    width: 50%;
+    opacity: 70%;
+    transition: 0.3s ease;
+}
+#gauche img:hover{
+    opacity: 100%;
+}
+#gauche .active-png{
+    opacity: 100%;
+}
+#milieu{
+    min-width: 55%;
+    max-width: 60%;
+}
+#navbar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#navbar li{
+    list-style: none;
+    padding: 0 20px;
+    position: relative;
+}
+#navbar li a{
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: rgb(190, 190, 190);
+    transition: 0.3s ease;
+}
+#navbar li a:hover,
+#navbar li a.active{
+    color: white;
+}
+#droite{
+    min-width: 19%;
+    max-width: 20%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0 20px;
+}
+#droite img{
+    width: 25px;
+    opacity: 75%;
+    transition: 0.3s ease;
+}
+#droite a{
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: rgb(190, 190, 190);
+    transition: 0.3s ease;
+}
+#droite a:hover,
+#droite  a.active{
+    color: white;
+}
+#droite img:hover{
+    opacity: 100%;
+}
+#droite .active-png{
+    opacity: 100%;
+}
+
+
+
+
+/*--------------------------------------------------------------------*/
+/*La parite hero qui contient le logo et la description de la marque  */
+/*--------------------------------------------------------------------*/
+
+#hero{
+    min-width: 99%;
+    display: flex;
+    padding: 100px 0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#hero img{
+    width: 60%;
+}
+#hero h1{
+    margin-bottom: 40px;
+}
+#hero p{
+    color: white;
+}
+#hero button{
+    background-image: url('../img/button1.png');
+    background-color: transparent;
+    color: #222;
+    border: 0;
+    padding: 18px 70px 30px 25px;
+    background-repeat: no-repeat;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+
+
+
+/*--------------------------------------------------------------------*/
+/*La parite descrition pour décrire les compliments alimentaire en génrale */
+/*--------------------------------------------------------------------*/
+#descriptions{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+#descriptions p{
+    color: white;
+}
+#descriptions .description{
+    width: 180px;
+    text-align: center;
+    padding: 25px 15px;
+    margin: 30px 20px;
+    box-shadow: 20px 20px 34px rgba(255,255,255,0.07);
+    border: 1px solid black;
+    background-color: rgba(255, 255, 255, 0.85);
+    transition: 0.3s ease;
+}
+#descriptions .description:hover{
+    box-shadow: 10px 10px 54px rgba(255,255,255,0.14);
+}
+#description-countainer{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    margin: 50px 0;
+}
+.description img{
+    width: 70%;
+    margin-bottom: 15px;
+}
+
+
+
+/*--------------------------------------------------------------------*/
+/*La parite meilleur produit */
+/*--------------------------------------------------------------------*/
+
+#meilleurs-produits{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 0;
+}
+.meilleurs-produits-countainer{
+    display: flex;
+    max-width: 98%;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.meilleur-prod{
+    width: 17%;
+    min-width: 190px;
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 20px 0px;
+    margin: 70px  10px;
+    border-radius: 7px;
+    border: 1px solid rgba(0, 0, 0, 0.65);
+    box-shadow: 10px 20px 30px rgba(255, 255, 255, 0.08);
+
+    overflow: hidden;
+    text-align: center;
+    transition: 0.4s ease;
+    color:#222;
+}
+.meilleur-prod:hover{
+    box-shadow: 10px 20px 30px rgba(255, 255, 255, 0.17);
+    transform: translateY(-10px);
+}
+.meilleur-prod img{
+    width: 90%;
+    margin-bottom: 20px;
+    transition: transform 0.4s ease;
+}
+.meilleur-prod:hover img{
+    transform: scale(1.1);
+}
+.meilleur-prod a{
+    padding: 10px 20px;
+    border-radius: 4px;
+    text-decoration: none;
+    color: #222;
+    border: solid 1px #222;
+    transition: 0.3s ease;
+}
+.meilleur-prod a:hover{
+    background-color: #222;
+    color: white;
+}
+
+#meilleurs-produits button{
+    background-image: url('../img/button1.png');
+    background-color: transparent;
+    color: #222;
+    border: 0;
+    padding: 18px 70px 30px 25px;
+    background-repeat: no-repeat;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+
+
+/*--------------------------------------------------------------------*/
+/*    La partie pour donner des infos sur protx    */
+/*--------------------------------------------------------------------*/
+
+
+
+#a-propos{
+    min-width: 99%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#a-propos-countainer{
+    max-width: 80%;
+    background: rgb(190, 190, 190);
+    padding: 60px;
+    margin: 50px 0;
+    border: 1px solid rgba(0, 0, 0, 0.65);
+    box-shadow: 10px 20px 30px rgba(255, 255, 255, 0.14);
+}
+#a-propos-countainer li{
+    list-style: none;
+}
+#a-propos-countainer li{
+    text-align: justify;
+    color: #222;
+    padding-left: 25px;
+    margin: 20px 0;
+    position: relative;
+}
+#a-propos-countainer li::before{
+    content: "✔";
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+
+
+/*--------------------------------------------------------------------*/
+/*    La partie footer    */
+/*--------------------------------------------------------------------*/
+footer{
+    background-color: rgb(190, 190, 190);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.footer-content{
+    display: flex;
+    padding: 40px 20px 0;
+    width: 100%;
+    justify-content: space-around;
+    color: #222;
+}
+.footer-content h4{
+    padding-bottom: 20px;
+    color: #222;
+}
+.footer-content p{
+    margin: 0 0 8px 0;
+}
+.footer-content .col .logo{
+    height: 35px;
+}
+.icons img{
+    width: 30px;
+    margin-right: 5px;
+}
+.copyright{
+    margin-top: 20px;
+} 
+.copyright p{
+    font-size: 15px;
+}
+
+
+
+
+/*--------------------------------------------------------------------*/
+/*    la partie catégorie pour les produits de la page produits   */
+/*--------------------------------------------------------------------*/
+
+.categorie{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: solid 1px white;
+    border-radius: 3px;
+    margin: 0 20px 60px;
+    padding: 30px 0 0 0;
+}
+.categorie-container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 99%;
+}
+.produit{
+    width: 19%;
+    min-width: 240px;
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 5px 0px 20px;
+    margin: 30px 2px 20px;
+    border-radius: 3px;
+    border: 1px solid #222;
+    box-shadow: 10px 20px 30px rgba(255, 255, 255, 0.08);
+    overflow: hidden;
+    text-align: center;
+    transition: 0.4s ease;
+    color:#222;
+
+}
+.produit:hover{
+    box-shadow: 10px 20px 30px rgba(255, 255, 255, 0.17);
+    transform: translateY(-10px);
+}
+.produit img{
+    width: 90%;
+    margin-bottom: 20px;
+    transition: transform 0.4s ease;
+}
+.produit:hover img{
+    transform: scale(1.1);
+}
+.produit a{
+    padding: 10px 20px;
+    border-radius: 4px;
+    text-decoration: none;
+    color: #222;
+    border: solid 1px #222;
+    transition: 0.3s ease;
+}
+.produit a:hover{
+    background-color: #222;
+    color: white;
+}
+
+
+
+/*--------------------------------------------------------------------*/
+/*    la partie details    */
+/*--------------------------------------------------------------------*/
+
+.produit-details{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0 100px;
+    gap: 0 20px;
+    height: 450px;
+}
+.produit-image{
+    padding: 25px 20px 0;
+    height: 100%;
+    width: 25%;
+    background-color: rgb(190, 190, 190);  
+    border: solid 1px #222;
+    border-radius: 4px;  
+}
+.produit-image img{
+    width: 100%;
+    transition: 0.3s ease;
+    overflow: hidden;
+}
+.produit-image:hover img{
+    transform: scale(1.15) translateY(-10px);
+}
+.details{
+    padding: 20px 10px;
+    width: 40%;
+    text-align: justify;
+    height: 100%;
+    background-color: rgb(190, 190, 190);
+    border: solid 1px #222;
+    border-radius: 4px;
+    text-wrap: wrap;
+}
+.details h4{
+    color: #222;
+    padding: 7px 0;
+    font-size: 30px;
+    font-weight: 800;
+}
+.details p{
+    color: #222;
+    font-size: 17px;
+}
+.details select{
+    display: block;
+    padding: 7px 10px 5px;
+    margin-bottom: 10px;
+    color: #222;
+}
+.details .quantite-selector{
+    display: block;
+    margin-bottom: 10px;
+}
+.details .quantite-selector input{
+    width: 75px;
+    padding: 7px 10px 5px;
+    text-align: center;
+    color: #222;
+    border: solid 1px #222;
+}
+.details .quantite-selector input:focus{
+    outline: none;
+}
+#ajouter-panier{
+    margin-left: 10px;
+}
+.details button{
+    padding: 7px 10px 5px;
+    text-align: center;
+    font-weight: bold;
+    color: #222;
+    transition: 0.3s ease;
+    border: solid 1px #222;
+}
+.details button:hover{
+    background-color: #222;
+    color: white;
+    border: solid 1px #222;
+}
+
+.similaires{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 20px 60px;
+    padding: 30px 0 0 0;
+}
+.similaires-container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 99%;
+    gap: 0 5px;
+}
+
+
+
+/*--------------------------------------------------------------------*/
+/*    la partie panier     */
+/*--------------------------------------------------------------------*/
+
+
+#panier{
+    margin: 50px 0;
+    padding: 0 30px;
+}
+#panier table{
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    white-space: nowrap;
+    background-color: rgb(190, 190, 190);
+}
+#panier table img{
+    width: 70px;
+}
+#panier table .supp-icon {
+    width: 20px;
+    height: 20px;
+    padding: 3px 0 0 1px;
+    background-color: transparent;
+    font-weight: bold;
+    border: solid 1px red;
+    border-radius: 10px;
+    color: red;
+    cursor: pointer;
+}
+#panier table td input{
+    width: 50px;
+}
+#panier table thead{
+    border: solid 1px #222;
+    border-left: none;
+    border-right: none;
+}
+#panier table td{
+    text-align: center;
+}
+#panier table thead td{
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 13px;
+    padding: 18px 5px;
+}
+#panier table td .panier-quantite input{
+    width: 60px;
+}
+
+#passer-commande{
+    width: 25%;
+    background: rgb(190, 190, 190);
+    margin-bottom: 150px;
+    text-align: center;
+    margin-left: 35%;
+    padding: 50px 20px;
+    color: #222;
+    box-shadow: 10px 20px 30px rgba(255, 255, 255, 0.14);
+}
+#passer-commande h4{
+    color: #222;
+    padding: 10px;
+}
+#commande p{
+    margin-bottom: 30px;
+}
+#commande input{
+    text-decoration: none;
+    background-color: rgb(190, 190, 190);
+    color: #222;
+    border: solid 1px #222;
+    border-radius: 2px;
+    font-size: 17px;
+    padding: 7px 10px 5px;
+    transition: 0.3s ease;
+}
+#commande input:hover{
+    color: rgb(190, 190, 190);
+    background-color: #222;
+}
+
+
+
+
+/*--------------------------------------------------------------------*/
+/*    la partie se connecter    */
+/*--------------------------------------------------------------------*/
+
+
+
+.login-form {
+    width: 30%;
+    margin: 100px 35%;
+    padding: 30px 10px;
+    background: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    border-radius: 5px;
+    color: #222;
+}
+.login-form h3{
+    color: #222;
+    margin-bottom: 20px;
+}
+.login-form label {
+    display: block;
+    text-align: left;
+    margin: 10px 0;
+}
+.login-form input {
+    width: 100%;
+    padding: 10px;
+    display: block;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.login-form .btn {
+    padding: 9px 14px 7px;
+    background-color: #222;
+    color: white;
+    border: solid 1px #222;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.login-form .btn:hover {
+    color: #222;
+    background-color: transparent;
+}
+.login-form p {
+    margin-top: 15px;
+}
+
+.login-form a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: bold;
+}
+.tel-connecter{
+    height: 90vh;
+}
+.login-form a:hover {
+    text-decoration: underline;
+}
+.etoile{
+    color: red;
+}
+
+
+/*--------------------------------------------------------------------*/
+/*    la partie création de compte    */
+/*--------------------------------------------------------------------*/
+
+
+.register-form {
+    width: 30%;
+    margin: 100px 35%;
+    padding: 30px 10px;
+    background: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    border-radius: 5px;
+    color: #222;
+}
+.register-form h3{
+    color: #222;
+    margin-bottom: 20px;
+}
+.register-form label {
+    display: block;
+    text-align: left;
+    margin: 10px 0;
+}
+.register-form input {
+    width: 100%;
+    padding: 10px;
+    display: block;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.register-form .btn {
+    padding: 9px 14px 7px;
+    background-color: #222;
+    color: white;
+    border: solid 1px #222;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.register-form .btn:hover {
+    color: #222;
+    background-color: transparent;
+}
+
+.register-form p {
+    margin-top: 15px;
+}
+
+.register-form a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: bold;
+}
+.tel-register{
+    height: 120vh;
+}
+.register-form a:hover {
+    text-decoration: underline;
+}
+.register-form p{
+    color: #222;
+}
+
+
+
+
+
+
+/*--------------------------------------------------------------------*/
+/*    la partie demander l'assistance    */
+/*--------------------------------------------------------------------*/
+
+
+.assistance-formulaire {
+    width: 30%;
+    margin: 100px 35%;
+    padding: 30px 10px;
+    background: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    border-radius: 5px;
+    color: #222;
+}
+.assistance-formulaire h3{
+    color: #222;
+    margin-bottom: 20px;
+}
+.assistance-formulaire label {
+    display: block;
+    text-align: left;
+    margin: 10px 0;
+}
+.assistance-formulaire p {
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.assistance-formulaire input,
+.assistance-formulaire select,
+.assistance-formulaire textarea {
+    width: 100%;
+    padding: 10px;
+    display: block;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.assistance-formulaire button {
+    padding: 9px 14px 7px;
+    background-color: #222;
+    color: white;
+    border: solid 1px #222;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.assistance-formulaire button:hover {
+    color: #222;
+    background-color: transparent;
+}
+.tel-assistance{
+    height: 120vh;
+    min-width: 100%;
+}
+.assistance-formulaire p {
+    margin-top: 15px;
+}
+
+.assistance-formulaire a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: bold;
+}
+.assistance-formulaire a:hover {
+    text-decoration: underline;
+}
+.assistance-formulaire p{
+    color: #222;
+}
+
+
+/*--------------------------------------------------------------------*/
+/*    la partie d'assistance    */
+/*--------------------------------------------------------------------*/
+
+
+
+#liste-assistance{
+    margin: 50px 0;
+    padding: 0 30px;
+    min-height: 70vh;
+}
+
+#liste-assistance h3{
+    text-align: center;
+    color: white;
+    margin: 20px 0;
+}
+#liste-assistance table{
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    white-space: nowrap;
+    background-color: rgb(190, 190, 190);
+}
+#liste-assistance table td{
+    width: 50px;
+}
+#liste-assistance table thead{
+    border: solid 1px #222;
+    border-left: none;
+    border-right: none;
+}
+#liste-assistance table td{
+    text-align: center;
+}
+#liste-assistance table thead td{
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 13px;
+    padding: 18px 5px;
+}
+#liste-assistance table tbody td{
+    font-weight: 500;
+    font-size: 12px;
+    padding: 13px 2px;
+    text-wrap: wrap;
+}
+
+
+
+
+
+
+
+
+
+
+@media (max-width:799px){
+    h1{
+        font-size: 35px;
+        line-height: 45px;
+        color: white;
+    }
+    
+    h2{
+        font-size: 36px;
+        line-height: 44px;
+        color: white;
+    }
+    
+    h4{
+        font-size: 15px;
+        color: white;
+    }
+    
+    h6{
+        font-weight: 500;
+        font-size: 12px;
+    }
+    
+    p {
+        font-size: 12px;
+        margin: 15px 0 20px 0;
+    }
+    
+    .section-p1{
+        padding: 30px 50px;
+    }
+    .section-m1{
+        margin: 30px 0; 
+    }
+
+
+
+
+    
+    #header{
+        min-width: 99%;
+        max-width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 15px 5px;
+    }
+    #gauche img{
+        width: 100%;
+    }
+    
+    #milieu{
+        min-width: 35%;
+        max-width: 36%;
+    }
+    #navbar{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    #navbar li{
+        padding: 0 10px 6px;
+    }
+    #navbar li a{
+        font-size: 13px;
+        font-weight: 500;
+    }
+    #droite{
+        min-width: 35%;
+        max-width: 34%;
+    }
+    #connexionbar{
+        flex-direction: column;
+        gap: 0 15px;
+    }
+    #droite img{
+        width: 15px;
+    }
+
+
+
+
+        
+    #hero{
+        padding: 50px 10px;
+        text-align: center;
+    }
+    #hero h1{
+        margin-bottom: 30px;
+    }
+
+    #descriptions .description{
+        width: 60%;
+        padding: 15px 12px;
+        margin: 20px 5px;
+    }
+    #description-countainer{
+        justify-items: center;
+        text-align: center;
+        justify-content: center;
+    }
+
+
+    .meilleur-prod{
+        width: 15%;
+        min-width: 150px;
+        background-color: rgba(255, 255, 255, 0.85);
+        padding: 15px 0px;
+        margin: 30px  5px;
+    }
+    .meilleur-prod a{
+        padding: 7px 16px;
+    }
+
+
+    #a-propos{
+        text-align: center;
+    }
+    #a-propos-countainer{
+        max-width: 90%;
+        padding: 15px;
+        margin: 30px 0;
+    }
+    #a-propos-countainer li{
+        font-size: 13px;
+        padding-left: 15px;
+        margin: 10px 0;
+    }
+    #a-propos-countainer li::before{
+        font-size: 10px;
+    }
+
+
+    .footer-content{
+        flex-direction: column;
+        padding: 40px 20px 0;
+        width: 100%;
+        color: #222;
+        }
+    .footer-content h4{
+        padding-bottom: 10px;
+    }
+    .footer-content p{
+        margin: 0 0 8px 0;
+    }
+    .footer-content .col{
+    margin: 0 0 30px 60px;
+    }
+    .footer-content .col .logo{
+        height: 25px;
+    }
+    .icons img{
+        width: 18px;
+        margin-right: 5px;
+    }
+
+
+
+
+    .produit-details{
+        display: inline;
+    }
+    .produit-image{ 
+        width: 70%;
+        margin: 15%;
+    }
+    .produit-image img{
+        width: 100%;
+        padding: 20px 0 10px;
+    }
+    .details{
+        width: 70%;
+        margin: 15%;
+    }
+    .details h4{
+        font-size: 20px;
+    }
+    .details p{
+        font-size: 13px;
+    }
+    
+    .details .quantite-selector{
+        display: block;
+        margin-bottom: 10px;
+    }
+    #ajouter-panier{
+        display: block;
+        margin: 10px 0 0;
+    }
+
+
+    .login-form {
+    width: 80%;
+    margin: 100px 10%;
+    }
+    .register-form {
+    width: 80%;
+    margin: 100px 10%;
+    }
+    
+    .assistance-formulaire {
+    width: 80%;
+    margin: 100px 10%;
+    }
+
+    
+        
+    #panier{
+        width: 100%;
+        padding: 0 0px;
+    }
+    #panier table img{
+        width: 40px;
+    }
+    #panier table .supp-icon {
+        width: 20px;
+        height: 20px;
+        padding: 3px 0 0 1px;
+    }
+    #panier table thead td{
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: 8px;
+        padding: 10px 1px;
+    }
+    #panier table tbody td{
+        font-weight: 500;
+        text-transform: uppercase;
+        font-size: 8px;
+        padding: 10px 1px;
+    }
+    #passer-commande{
+        width: 70%;
+        margin-bottom: 90px;
+        margin-left: 15%;
+        padding: 30px 10px;
+    }
+    #passer-commande h4{
+        padding: 5px;
+    }
+
+
+
+}
